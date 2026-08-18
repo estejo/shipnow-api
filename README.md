@@ -19,7 +19,7 @@ API RESTful desarrollada en Node.js y Express para la gestión de usuarios, pedi
    npm install
 
 
-**Justificación Arquitectónica: Separación de Capas (Service vs. Repository) **
+## **Justificación Arquitectónica: Separación de Capas (Service vs. Repository) **
 En este proyecto se implementó el patrón de diseño en capas desacoplando explícitamente la Capa de Servicio (Service) de la Capa de Repositorio (Repository). Esta decisión responde a los siguientes principios de diseño de software:
 
 ***1. Capa de Repositorio (src/repositories/)**
